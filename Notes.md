@@ -2,6 +2,11 @@
 
 * Batterie : 11,1 V
 
+* Moteur brushless =/= MCC : 
+La différence est que le support des aimants forment le rotor dans un moteur brushless alors que ce sont les bobines qui tournent pour un moteur à courant continu.
+
+* Moteur de 50 A alimenté en 10 V ==> P = 500 W.
+
 * Notre dragster n'est pas sûr d'aller droit --> va nécessiter un asservissement sur le servo-moteur de la roue avant
 
 * Servo moteur : XL-320 7,4 V

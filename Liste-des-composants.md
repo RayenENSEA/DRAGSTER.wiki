@@ -19,3 +19,7 @@
 * 11,1 V
 * 49,95 Wh
 * 4500 mAh
+
+
+**Moteur pas à pas** : 
+* XL-320

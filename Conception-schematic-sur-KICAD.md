@@ -8,3 +8,5 @@ Un régulateur de tension pour avoir du 3.3 V ( tension délivrée 11.1V )
 - Avancer droit
 - Avancer droit de 10m
 - Avancer droit de 10m le plus vite possible
+
+Connecteurs pour l'alimentation de la carte

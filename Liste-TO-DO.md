@@ -11,3 +11,5 @@
 * On va devoir communiquer en UART
 
 Une communication UART est par définition asynchrone, c'est-à-dire que l'émetteur et le récepteur ne partagent pas la même horloge et donc qu'elles peuvent dérivées l'une par rapport à l'autre.
+
+* Question de l'impact sur l'environnement ? Recharge batterie, matériaux composants (plastique...)...

@@ -21,5 +21,5 @@
 * 4500 mAh
 
 
-**Moteur pas à pas** : 
+**Servomoteur** : 
 * XL-320

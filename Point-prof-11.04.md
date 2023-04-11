@@ -8,7 +8,7 @@
 
 * UART : TX et RX. Il n'y a pas d'horloge, on définit la fréquence.
 
-* Faire les alims --> trouver les bons régulateurs (voir sur page moodle des autres projets)
+* Faire les alims --> trouver les bons régulateurs (MAX5033DUSA+ sur Mouser)
 
 * Lister tous les connecteurs entrée / sortie
 

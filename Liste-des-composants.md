@@ -23,3 +23,4 @@
 
 **Servomoteur** : 
 * XL-320
+* https://emanual.robotis.com/docs/en/dxl/x/xl320/ 
